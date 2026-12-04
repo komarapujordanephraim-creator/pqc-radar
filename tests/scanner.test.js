@@ -1,4 +1,4 @@
-// Run: node --test tests/
+// Run: node --test tests/scanner.test.js
 const test = require("node:test");
 const assert = require("node:assert");
 global.self = global;
